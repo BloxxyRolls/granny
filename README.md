@@ -1,1 +1,1 @@
-# granny
+download the file to play
